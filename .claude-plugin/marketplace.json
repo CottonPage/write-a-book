@@ -1,0 +1,12 @@
+{
+  "name": "cottonpage",
+  "description": "Write a book with Claude and hold it in your hands.",
+  "owner": { "name": "CottonPage", "email": "hello@cottonpage.com" },
+  "plugins": [
+    {
+      "name": "cottonpage",
+      "source": "./",
+      "description": "Write a whole book with Claude, chapter by chapter, and see it as real book pages with the price of a printed copy."
+    }
+  ]
+}
