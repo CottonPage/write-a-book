@@ -10,14 +10,15 @@ book or a collection of stories. It asks a few questions, keeps a sheet of names
 writes one full chapter at a time. In a true story it never makes anything up: it asks you.
 
 **A connector to CottonPage.** If you say yes, Claude saves your finished chapters as a private draft, word
-for word. You get a link that opens them as book pages. Claude can also tell you what printed copies
-cost, delivered to your country.
+for word. It can show you the book's pages in the chat, and you get a link that opens them. Claude can
+also tell you what printed copies cost, delivered to your country.
 
 ## Try it
 
 - "Help me write a book about my grandmother's bakery."
 - "Here are my first three chapters. Read them, then let's write the fourth."
 - "Save the finished chapters so I can see them as a book."
+- "Show me my book as pages."
 - "What would ten copies cost, delivered to Canada?"
 
 ## Good to know

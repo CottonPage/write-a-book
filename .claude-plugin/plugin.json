@@ -1,7 +1,7 @@
 {
   "name": "cottonpage",
   "displayName": "CottonPage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Write a whole book with Claude, chapter by chapter, and see it as real book pages with the price of a printed copy.",
   "author": {
     "name": "CottonPage",
