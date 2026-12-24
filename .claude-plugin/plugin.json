@@ -1,5 +1,6 @@
 {
   "name": "cottonpage",
+  "displayName": "CottonPage",
   "version": "1.0.0",
   "description": "Write a whole book with Claude, chapter by chapter, and see it as real book pages with the price of a printed copy.",
   "author": {
@@ -8,6 +9,9 @@
     "url": "https://cottonpage.com"
   },
   "homepage": "https://cottonpage.com/assistants",
+  "repository": "https://github.com/CottonPage/write-a-book",
+  "documentationUrl": "https://cottonpage.com/assistants",
+  "supportUrl": "https://cottonpage.com/contact",
   "license": "MIT",
   "keywords": [
     "books",
@@ -16,5 +20,6 @@
     "novel",
     "printing"
   ],
-  "privacyPolicyUrl": "https://cottonpage.com/privacy"
+  "privacyPolicyUrl": "https://cottonpage.com/privacy",
+  "termsOfServiceUrl": "https://cottonpage.com/terms"
 }
